@@ -1,0 +1,21 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Arquivos grandes (>50MB) — excedem limite do GitHub
+EKOS - Telemetria e Armadilhas Eletrônicas/CSV/Layers/LAYER_MAP_*.csv
+EKOS - Telemetria e Armadilhas Eletrônicas/PARQUET/
+
+# Metos Parquet (potencialmente grande)
+Metos - Estação Meteorológica/PARQUET/
+
+# Cropman Parquet
+Cropman - Análise de solo/PARQUET/
+
+# OneSoil JPG e Parquet
+OneSoil - Imagens de Satélite/JPG/
+OneSoil - Imagens de Satélite/PARQUET/
+
+# OS
+.DS_Store
